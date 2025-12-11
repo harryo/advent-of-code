@@ -47,11 +47,11 @@ class Heap {
       this.heap.push(...items);
       return;
     }
-    items.forEach((item) => {
+    for (const item of items) {
       const distance = this.getDistance(item);
       const index = findIndex(this.heap.slice(this.ptr), (o) => distance - this.getDistance(o));
       this.heap.splice(this.ptr + index, 0, item);
-    });
+    }
   }
 }
 

@@ -22,7 +22,8 @@
     "react-dom": "^18.2.0",
     "rxjs": "^6.6.7",
     "tailwind-merge": "^2.1.0",
-    "tailwindcss-animate": "^1.0.7"
+    "tailwindcss-animate": "^1.0.7",
+    "z3-solver": "^4.15.4"
   },
   "devDependencies": {
     "@types/react": "^18.2.43",

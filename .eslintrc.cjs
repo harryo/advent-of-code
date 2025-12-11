@@ -24,6 +24,7 @@ module.exports = {
     'no-multi-str': 'off',
     'no-plusplus': 'off',
     'react-refresh/only-export-components': ['warn', { allowConstantExport: true }],
+    'no-restricted-syntax': ['error', 'WithStatement', "BinaryExpression[operator='in']"],
   },
 
 };
